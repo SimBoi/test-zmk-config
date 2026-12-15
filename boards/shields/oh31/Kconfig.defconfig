@@ -3,8 +3,6 @@ if SHIELD_OH31
 config ZMK_KEYBOARD_NAME
     default "oh31"
 
-config ZMK_BLE_EXPERIMENTAL_FEATURES
-    default y
 
 config EC11
     default y

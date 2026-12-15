@@ -6,13 +6,6 @@ config ZMK_KEYBOARD_NAME
 config ZMK_BLE_EXPERIMENTAL_FEATURES
     default y
 
-config SSD1306
-    default y
-config I2C
-    default y
-config ZMK_DISPLAY
-    default y
-
 config EC11
     default y
 

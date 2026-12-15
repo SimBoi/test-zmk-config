@@ -9,9 +9,6 @@ type: shield
 url: https://github.com/SimBoi/oh31-zmk-config
 features:
   - keys
-  - display
   - encoder
 requires:
   - pro_micro
-exposes:
-  - i2c_oled

@@ -1,0 +1,17 @@
+# This file was generated from a template. Edit it to match your keyboard.
+# See https://zmk.dev/docs/development/hardware-integration/hardware-metadata-files
+# for instructions.
+
+file_format: "1"
+id: oh31
+name: oh31
+type: shield
+url: https://github.com/SimBoi/oh31-zmk-config
+features:
+  - keys
+  - display
+  - encoder
+requires:
+  - pro_micro
+exposes:
+  - i2c_oled

@@ -12,14 +12,8 @@ config I2C
     default y
 config ZMK_DISPLAY
     default y
-config ZMK_DISPLAY_WORK_QUEUE_SYSTEM
-    default y
-config ZMK_DISPLAY_STATUS_SCREEN_CUSTOM
-    default y
 
 config EC11
-    default y
-config EC11_TRIGGER_GLOBAL_THREAD
     default y
 
 config ZMK_SLEEP
